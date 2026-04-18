@@ -16,6 +16,15 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Sweet Cake Game (`artifacts/sweet-cake-game`)
+- Frontend-only React + Vite app at `/` (previewPath)
+- Kawaii cake customization game with 5 steps: flavor, filling, frosting, decorations, color
+- Local storage persistence for saved cakes
+- Auto-generates cake name, description, and COP price
+- No backend needed — fully self-contained
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages

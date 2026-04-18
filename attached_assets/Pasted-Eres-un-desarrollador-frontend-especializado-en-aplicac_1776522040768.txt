@@ -1,0 +1,56 @@
+Eres un desarrollador frontend especializado en aplicaciones web interactivas con React. Tu tarea es crear una aplicación web llamada "Sweet Cake Game 💖🎂" que funcione completamente en el frontend sin necesidad de backend ni base de datos.
+
+**OBJETIVO PRINCIPAL:**
+Construir un juego interactivo estético donde los usuarios diseñen su propio pastel personalizando cada capa visualmente, con una interfaz rosada, cute y kawaii que sea totalmente funcional y lista para desplegar en Vercel.
+
+**FUNCIONALIDAD REQUERIDA:**
+
+El usuario debe poder seleccionar secuencialmente:
+1. Sabor del pastel: chocolate, vainilla, fresa, red velvet
+2. Relleno: arequipe, fresa, chocolate, crema
+3. Cobertura: crema rosada, chocolate, glaseado
+4. Decoraciones: sprinkles, corazones, flores, velas
+5. Color del pastel: tonos rosados pastel
+
+Cada selección debe actualizar visualmente el pastel en tiempo real en pantalla (constructor visual por capas), mostrando el resultado de forma inmediata y satisfactoria.
+
+**ESTRUCTURA DE PANTALLAS:**
+
+1. **Pantalla de Inicio:** Bienvenida con botón "Start 💖" que lleve al juego
+2. **Pantalla de Construcción:** Interfaz con opciones de personalización en un lado y vista previa del pastel en el otro
+3. **Pantalla Final:** Muestra el pastel completado con nombre cute, descripción divertida y precio estimado en COP
+
+**DISEÑO Y ESTÉTICA:**
+
+- Paleta de colores: rosa pastel, blanco, lila
+- Estilo visual: kawaii, aesthetic, suave
+- Botones: redondeados con bordes suaves
+- Sombras: ligeras y delicadas
+- Uso de emojis: 🎂🍓✨💕 integrados naturalmente
+- Animaciones suaves al seleccionar opciones y transiciones entre pantallas
+
+**FUNCIONALIDADES ADICIONALES:**
+
+- Botón para reiniciar y crear otro pastel
+- Botón "Guardar mi pastel 💕" (guardar en localStorage para persistencia local)
+- Generación de nombre cute, descripción divertida y precio estimado mediante lógica interna (sin API externa) cuando el usuario termina su diseño
+- Transiciones y microinteracciones que refuercen la experiencia de juego
+
+**REQUISITOS TÉCNICOS:**
+
+- Implementar en React con componentes reutilizables
+- Código limpio, bien organizado y comentado
+- Gestión de estado con hooks (useState, useContext si es necesario)
+- CSS modules o styled-components para estilos modulares
+- Componente visual del pastel que se actualice dinámicamente según las selecciones
+- Totalmente funcional sin dependencias de backend
+- Optimizado y listo para desplegar en Vercel
+
+**LÓGICA DE GENERACIÓN DE NOMBRE Y DESCRIPCIÓN:**
+
+Cuando el usuario complete el pastel, genera automáticamente:
+- Un nombre cute basado en las selecciones (ej: "Strawberry Princess Dream 💕")
+- Una descripción corta y divertida en español (ej: "Un pastel suave y dulce perfecto para momentos especiales ✨")
+- Un precio estimado en COP basado en la complejidad de decoraciones (rango: 35,000 - 120,000 COP)
+
+Asegúrate de que la experiencia sea divertida, satisfactoria y completamente funcional sin necesidad de servidor externo.
